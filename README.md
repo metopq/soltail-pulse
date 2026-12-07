@@ -3,7 +3,7 @@
 **Solana Launchpad Survival, Narrative Rotation, Corporate Treasury Risk & Shareable Research Brief Studio** powered by CoinGecko API and live Solana Mainnet JSON-RPC.
 
 - **Live App:** https://metopq.github.io/soltail-pulse/
-- **Demo Video (<= 3 min):** *Link added after upload*
+- **Demo Video (<= 3 min):** https://youtu.be/ALRP1ebH7x8
 
 ![Launchpad Survival Overview](screenshots/survival_overview.png)
 ![Narrative Rotation & Treasury Risk](screenshots/rotation_treasury.png)
